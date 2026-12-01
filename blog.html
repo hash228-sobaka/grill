@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Блог | GrillMaster</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body { background: #f8f9fa; }
+        .blog-text {
+            max-width: 700px;
+            margin: 40px auto 0 auto;
+            padding: 0 16px 40px 16px;
+        }
+        .blog-text h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .blog-text .subtitle {
+            color: #888;
+            text-align: center;
+            margin-bottom: 32px;
+        }
+        .blog-article {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            margin-bottom: 32px;
+            padding: 28px 24px 22px 24px;
+        }
+        .blog-article-date {
+            color: #ff6b35;
+            font-size: 0.98rem;
+            margin-bottom: 6px;
+        }
+        .blog-article-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: #222;
+        }
+        .blog-article-text {
+            color: #444;
+            font-size: 1.08rem;
+            line-height: 1.7;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-fire"></i> GrillMaster
+            </a>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="catalog.html">Каталог</a>
+                <a href="blog.html" class="active">Блог</a>
+                <a href="contacts.html">Контакты</a>
+                <div class="profile-dropdown">
+                    <a href="profile/index.php" class="auth-link">
+                        <i class="fas fa-user"></i>
+                        <span class="user-name">Профиль</span>
+                    </a>
+                </div>
+                <a href="login.html" class="auth-link">
+                    <i class="fas fa-sign-in-alt"></i> Войти
+                </a>
+                <a href="register.html" class="auth-link">
+                    <i class="fas fa-user-plus"></i> Регистрация
+                </a>
+                <a href="cart.html" class="cart-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+    <main class="blog-text">
+        <h1>Блог GrillMaster</h1>
+        <div class="subtitle">Свежие советы, рецепты и вдохновение для вашего BBQ</div>
+
+        <div class="blog-article">
+            <div class="blog-article-date">15 мая 2023</div>
+            <div class="blog-article-title">Как правильно приготовить стейк на гриле</div>
+            <div class="blog-article-text">
+                Идеальный стейк начинается с правильного выбора мяса и подготовки гриля. Используйте только свежие продукты, дайте мясу полежать при комнатной температуре, а гриль хорошо разогрейте. Для прожарки medium достаточно 3-4 минут с каждой стороны. Не забывайте дать стейку "отдохнуть" перед подачей!
+            </div>
+        </div>
+
+        <div class="blog-article">
+            <div class="blog-article-date">2 мая 2023</div>
+            <div class="blog-article-title">Уход за грилем: как продлить срок службы</div>
+            <div class="blog-article-text">
+                После каждого использования очищайте решётку и внутренние поверхности гриля. Для газовых моделей важно проверять состояние горелок и шлангов. Зимой храните гриль в сухом месте или используйте чехол. Регулярный уход — залог долгой службы вашего оборудования.
+            </div>
+        </div>
+
+        <div class="blog-article">
+            <div class="blog-article-date">22 апреля 2023</div>
+            <div class="blog-article-title">10 лучших рецептов овощей на гриле</div>
+            <div class="blog-article-text">
+                Овощи на гриле — это быстро, вкусно и полезно. Попробуйте приготовить баклажаны, кабачки, кукурузу, сладкий перец или шампиньоны. Для маринада используйте оливковое масло, чеснок и немного лимонного сока. Экспериментируйте с любимыми специями!
+            </div>
+        </div>
+
+        <div class="blog-article">
+            <div class="blog-article-date">10 апреля 2023</div>
+            <div class="blog-article-title">Как выбрать гриль: гид по типам</div>
+            <div class="blog-article-text">
+                Газовый, угольный или электрический? Газовые грили удобны и быстро разогреваются, угольные — для любителей классического вкуса, а электрические подойдут для балкона или дачи без газа. Выбирайте гриль под свои задачи и стиль жизни!
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>GrillMaster</h3>
+                    <p>Интернет-магазин профессиональных грилей и аксессуаров для BBQ с 2015 года.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Каталог</h3>
+                    <ul>
+                        <li><a href="catalog.html?type=gas">Газовые грили</a></li>
+                        <li><a href="catalog.html?type=charcoal">Угольные грили</a></li>
+                        <li><a href="catalog.html?type=electric">Электрические грили</a></li>
+                        <li><a href="#">Аксессуары</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Компания</h3>
+                    <ul>
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Гарантия</a></li>
+                        <li><a href="#">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@grillmaster.ru</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Москва, ул. Грильная, 15</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 GrillMaster. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

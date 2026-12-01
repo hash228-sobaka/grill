@@ -1,0 +1,218 @@
+.profile-page {
+    padding: 40px 0;
+}
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 30px;
+}
+
+.profile-sidebar {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+.profile-user {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.profile-avatar {
+    width: 60px;
+    height: 60px;
+    background: #f5f5f5;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+}
+
+.profile-avatar i {
+    font-size: 24px;
+    color: #666;
+}
+
+.profile-info h3 {
+    margin: 0 0 5px;
+    font-size: 18px;
+}
+
+.profile-info p {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.profile-nav {
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-nav a {
+    padding: 12px 15px;
+    color: #333;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-bottom: 5px;
+    transition: all 0.3s;
+}
+
+.profile-nav a i {
+    margin-right: 10px;
+    width: 20px;
+}
+
+.profile-nav a.active {
+    background: #ff6b35;
+    color: #fff;
+}
+
+.profile-nav a:hover:not(.active) {
+    background: #f5f5f5;
+}
+
+.profile-nav .logout {
+    margin-top: 20px;
+    color: #dc3545;
+}
+
+.profile-content {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding: 30px;
+}
+
+.profile-tab {
+    display: none;
+}
+
+.profile-tab.active {
+    display: block;
+}
+
+.profile-tab h2 {
+    margin: 0 0 30px;
+    font-size: 24px;
+}
+
+.profile-info-display {
+    max-width: 600px;
+}
+
+.info-group {
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.info-group:last-child {
+    border-bottom: none;
+}
+
+.info-group label {
+    display: block;
+    color: #666;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.info-group span {
+    font-size: 16px;
+    color: #333;
+}
+
+.orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.order-item {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.order-number {
+    font-weight: bold;
+    font-size: 16px;
+    margin-right: 15px;
+}
+
+.order-date {
+    color: #666;
+}
+
+.order-status {
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.order-status.new {
+    background: #e3f2fd;
+    color: #1976d2;
+}
+
+.order-status.processing {
+    background: #fff3e0;
+    color: #f57c00;
+}
+
+.order-status.completed {
+    background: #e8f5e9;
+    color: #388e3c;
+}
+
+.order-status.cancelled {
+    background: #ffebee;
+    color: #d32f2f;
+}
+
+.order-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.no-orders {
+    text-align: center;
+    color: #666;
+    padding: 30px;
+}
+
+.error-message {
+    background-color: #f44336;
+    color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .profile-layout {
+        grid-template-columns: 1fr;
+    }
+    
+    .profile-sidebar {
+        margin-bottom: 20px;
+    }
+} 

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог грилей | GrillMaster</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/catalog.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-fire"></i> GrillMaster
+            </a>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="catalog.html" class="active">Каталог</a>
+                <a href="blog.html">Блог</a>
+                <a href="contacts.html">Контакты</a>
+                <div class="profile-dropdown">
+                    <a href="profile/index.php" class="auth-link">
+                        <i class="fas fa-user"></i>
+                        <span class="user-name">Профиль</span>
+                    </a>
+                </div>
+                <a href="login.html" class="auth-link">
+                    <i class="fas fa-sign-in-alt"></i> Войти
+                </a>
+                <a href="register.html" class="auth-link">
+                    <i class="fas fa-user-plus"></i> Регистрация
+                </a>
+                <a href="cart.html" class="cart-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </nav>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Хлебные крошки -->
+    <section class="breadcrumbs">
+        <div class="container">
+            <a href="index.html">Главная</a> / <span>Каталог</span>
+        </div>
+    </section>
+
+    <!-- Основной контент каталога -->
+    <main class="catalog-page">
+        <div class="container">
+            <h1 class="page-title">Каталог грилей</h1>
+            
+            <!-- Фильтры и сортировка -->
+            <div class="catalog-controls">
+                <button class="filter-toggle">Фильтры <i class="fas fa-sliders-h"></i></button>
+                
+                <div class="filters-panel">
+                    <div class="filter-group">
+                        <h3>Тип гриля</h3>
+                        <div class="filter-options">
+                            <label><input type="checkbox" name="grill-type" value="all" checked> Все</label>
+                            <label><input type="checkbox" name="grill-type" value="gas"> Газовые</label>
+                            <label><input type="checkbox" name="grill-type" value="charcoal"> Угольные</label>
+                            <label><input type="checkbox" name="grill-type" value="electric"> Электрические</label>
+                        </div>
+                    </div>
+                    <div class="filter-group">
+                        <h3>Производитель</h3>
+                        <div class="filter-options">
+                            <label><input type="checkbox" name="brand" value="all" checked> Все</label>
+                            <label><input type="checkbox" name="brand" value="weber"> Weber</label>
+                            <label><input type="checkbox" name="brand" value="char-broil"> Char-Broil</label>
+                            <label><input type="checkbox" name="brand" value="broil-king"> Broil King</label>
+                            <label><input type="checkbox" name="brand" value="napoleon"> Napoleon</label>
+                        </div>
+                    </div>
+                    <div class="filter-group">
+                        <h3>Цена, ₽</h3>
+                        <div class="price-range">
+                            <input type="number" id="min-price" placeholder="от 10 000" min="0">
+                            <span>-</span>
+                            <input type="number" id="max-price" placeholder="до 100 000" min="0">
+                        </div>
+                    </div>
+                    <div class="filter-buttons">
+                        <button class="btn btn-primary apply-filters">Применить</button>
+                        <button class="btn btn-outline reset-filters">Сбросить</button>
+                    </div>
+                </div>
+
+                <div class="sorting">
+                    <label>Сортировка:</label>
+                    <select id="sort-by">
+                        <option value="popular">По популярности</option>
+                        <option value="price-asc">По возрастанию цены</option>
+                        <option value="price-desc">По убыванию цены</option>
+                        <option value="newest">По новизне</option>
+                        <option value="rating">По рейтингу</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Сетка товаров -->
+            <div class="products-grid">
+                <!-- Товары будут подгружаться через JS -->
+            </div>
+
+            <!-- Пагинация -->
+            <div class="pagination">
+                <a href="#" class="page-nav disabled"><i class="fas fa-chevron-left"></i></a>
+                <a href="#" class="page-number active">1</a>
+                <a href="#" class="page-number">2</a>
+                <a href="#" class="page-number">3</a>
+                <a href="#" class="page-nav"><i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>GrillMaster</h3>
+                    <p>Интернет-магазин профессиональных грилей и аксессуаров для BBQ с 2015 года.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Каталог</h3>
+                    <ul>
+                        <li><a href="catalog.html?type=gas">Газовые грили</a></li>
+                        <li><a href="catalog.html?type=charcoal">Угольные грили</a></li>
+                        <li><a href="catalog.html?type=electric">Электрические грили</a></li>
+                        <li><a href="#">Аксессуары</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Компания</h3>
+                    <ul>
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Гарантия</a></li>
+                        <li><a href="#">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@grillmaster.ru</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Москва, ул. Грильная, 15</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 GrillMaster. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/catalog.js"></script>
+</body>
+</html>

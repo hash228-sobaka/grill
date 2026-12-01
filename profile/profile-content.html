@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет | GrillMaster</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container">
+            <a href="/index.html" class="logo">
+                <i class="fas fa-fire"></i> GrillMaster
+            </a>
+            <nav class="nav">
+                <a href="/index.html">Главная</a>
+                <a href="/catalog.html">Каталог</a>
+                <a href="/blog.html">Блог</a>
+                <a href="/contacts.html">Контакты</a>
+                <a href="/cart.html" class="cart-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Хлебные крошки -->
+    <section class="breadcrumbs">
+        <div class="container">
+            <a href="/index.html">Главная</a> / <span>Личный кабинет</span>
+        </div>
+    </section>
+
+    <!-- Основной контент -->
+    <main class="profile-page">
+        <div class="container">
+            <div class="profile-layout">
+                <!-- Боковое меню -->
+                <aside class="profile-sidebar">
+                    <div class="profile-user">
+                        <div class="profile-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="profile-info">
+                            <h3 id="user-name">Имя пользователя</h3>
+                            <p id="user-email">email@example.com</p>
+                        </div>
+                    </div>
+                    <nav class="profile-nav">
+                        <a href="#profile" class="active" data-tab="profile">
+                            <i class="fas fa-user-circle"></i>
+                            Личные данные
+                        </a>
+                        <a href="#orders" data-tab="orders">
+                            <i class="fas fa-shopping-bag"></i>
+                            Мои заказы
+                        </a>
+                        <a href="/logout.php" class="logout">
+                            <i class="fas fa-sign-out-alt"></i>
+                            Выйти
+                        </a>
+                    </nav>
+                </aside>
+
+                <!-- Основной контент профиля -->
+                <div class="profile-content">
+                    <!-- Вкладка личных данных -->
+                    <div class="profile-tab active" id="profile-tab">
+                        <h2>Личные данные</h2>
+                        <div class="profile-info-display">
+                            <div class="info-group">
+                                <label>Имя:</label>
+                                <span id="display-name"></span>
+                            </div>
+                            <div class="info-group">
+                                <label>Email:</label>
+                                <span id="display-email"></span>
+                            </div>
+                            <div class="info-group">
+                                <label>Телефон:</label>
+                                <span id="display-phone"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Вкладка заказов -->
+                    <div class="profile-tab" id="orders-tab">
+                        <h2>Мои заказы</h2>
+                        <div class="orders-list" id="orders-list">
+                            <!-- Заказы будут добавляться через JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>GrillMaster</h3>
+                    <p>Интернет-магазин профессиональных грилей и аксессуаров для BBQ с 2015 года.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Каталог</h3>
+                    <ul>
+                        <li><a href="/catalog.html?type=gas">Газовые грили</a></li>
+                        <li><a href="/catalog.html?type=charcoal">Угольные грили</a></li>
+                        <li><a href="/catalog.html?type=electric">Электрические грили</a></li>
+                        <li><a href="#">Аксессуары</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Компания</h3>
+                    <ul>
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Гарантия</a></li>
+                        <li><a href="#">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@grillmaster.ru</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Москва, ул. Грильная, 15</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 GrillMaster. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/profile.js"></script>
+</body>
+</html> 

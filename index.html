@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrillMaster - Премиальные грили для BBQ</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-fire"></i> GrillMaster
+            </a>
+            <nav class="nav">
+                <a href="index.html" class="active">Главная</a>
+                <a href="catalog.html">Каталог</a>
+                <a href="blog.html">Блог</a>
+                <a href="contacts.html">Контакты</a>
+                <div class="profile-dropdown">
+                    <a href="profile/index.php" class="auth-link">
+                        <i class="fas fa-user"></i>
+                        <span class="user-name">Профиль</span>
+                    </a>
+                </div>
+                <a href="login.html" class="auth-link">
+                    <i class="fas fa-sign-in-alt"></i> Войти
+                </a>
+                <a href="register.html" class="auth-link">
+                    <i class="fas fa-user-plus"></i> Регистрация
+                </a>
+                <a href="cart.html" class="cart-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </nav>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Герой-баннер -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Профессиональные грили для истинных ценителей BBQ</h1>
+                <p>Огромный выбор от ведущих мировых производителей с гарантией до 5 лет</p>
+                <div class="hero-buttons">
+                    <a href="catalog.html" class="btn btn-primary">Смотреть каталог</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="/img/scale_100.jfif" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают нас</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Быстрая доставка</h3>
+                    <p>Доставка по всей России за 1-3 дня</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Гарантия 5 лет</h3>
+                    <p>Официальная гарантия на все модели</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Поддержка 24/7</h3>
+                    <p>Консультации по выбору и использованию</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Популярные категории -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Категории грилей</h2>
+            <div class="categories-grid">
+                <a href="catalog.html?type=gas" class="category-card">
+                    <img src="img/gas1.jpg" alt="Газовые грили">
+                    <div class="category-overlay">
+                        <h3>Газовые грили</h3>
+                        <p>15 моделей</p>
+                    </div>
+                </a>
+                <a href="catalog.html?type=charcoal" class="category-card">
+                    <img src="img/ygol.webp" alt="Угольные грили">
+                    <div class="category-overlay">
+                        <h3>Угольные грили</h3>
+                        <p>12 моделей</p>
+                    </div>
+                </a>
+                <a href="catalog.html?type=electric" class="category-card">
+                    <img src="img/el.jpg" alt="Электрические грили">
+                    <div class="category-overlay">
+                        <h3>Электрические грили</h3>
+                        <p>8 моделей</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Хиты продаж -->
+    <section class="popular-products">
+        <div class="container">
+            <h2 class="section-title">Хиты продаж</h2>
+            <div class="products-grid">
+                <!-- Товар 1 -->
+                <div class="product-card">
+                    <div class="product-badge">Топ продаж</div>
+                    <img src="img/hit1.webp" alt="Weber Spirit II E-310" class="product-image">
+                    <div class="product-info">
+                        <h3>Weber Spirit II E-310</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(24)</span>
+                        </div>
+                        <p class="product-desc">Газовый гриль с 3 конфорками, площадь приготовления 529 кв.см</p>
+                        <div class="product-price">34 990 ₽</div>
+                    </div>
+                </div>
+                <!-- Товар 2 -->
+                <div class="product-card">
+                    <img src="img/hit2.001" alt="Char-Broil Performance 650" class="product-image">
+                    <div class="product-info">
+                        <h3>Char-Broil Performance 650</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(18)</span>
+                        </div>
+                        <p class="product-desc">Газовый гриль с 4 конфорками, площадь приготовления 650 кв.см</p>
+                        <div class="product-price">42 500 ₽</div>
+                    </div>
+                </div>
+                <!-- Товар 3 -->
+                <div class="product-card">
+                    <div class="product-badge">Новинка</div>
+                    <img src="img/hit3.webp" alt="Broil King Baron S490" class="product-image">
+                    <div class="product-info">
+                        <h3>Broil King Baron S490</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(32)</span>
+                        </div>
+                        <p class="product-desc">Мощный газовый гриль с 4 конфорками и боковой горелкой</p>
+                        <div class="product-price">56 990 ₽</div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-footer">
+                <a href="catalog.html" class="btn btn-outline">Смотреть все товары</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>GrillMaster</h3>
+                    <p>Интернет-магазин профессиональных грилей и аксессуаров для BBQ с 2015 года.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Каталог</h3>
+                    <ul>
+                        <li><a href="catalog.html?type=gas">Газовые грили</a></li>
+                        <li><a href="catalog.html?type=charcoal">Угольные грили</a></li>
+                        <li><a href="catalog.html?type=electric">Электрические грили</a></li>
+                        <li><a href="#">Аксессуары</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Компания</h3>
+                    <ul>
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Гарантия</a></li>
+                        <li><a href="#">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@grillmaster.ru</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Москва, ул. Грильная, 15</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 GrillMaster. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

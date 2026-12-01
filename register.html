@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация - GrillMaster</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container">
+            <a href="/" class="logo">
+                <i class="fas fa-fire"></i> GrillMaster
+            </a>
+            <nav class="nav">
+                <a href="/">Главная</a>
+                <a href="/catalog.html">Каталог</a>
+                <a href="/blog.html">Блог</a>
+                <a href="/contacts.html">Контакты</a>
+                <a href="/login.html" class="auth-link">
+                    <i class="fas fa-sign-in-alt"></i> Войти
+                </a>
+                <a href="/register.html" class="auth-link active">
+                    <i class="fas fa-user-plus"></i> Регистрация
+                </a>
+                <a href="/cart.html" class="cart-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </nav>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Форма регистрации -->
+    <section class="auth-page">
+        <div class="auth-container modern">
+            <div class="auth-content">
+                <div class="auth-header">
+                    <div class="auth-logo">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h1>Создать аккаунт</h1>
+                    <p>Присоединяйтесь к сообществу GrillMaster</p>
+                </div>
+                <form id="register-form" class="auth-form" action="/auth.php" method="POST">
+                    <input type="hidden" name="action" value="register">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <div class="input-with-icon">
+                                <i class="fas fa-user"></i>
+                                <input type="text" id="firstname" name="firstname" required placeholder="Имя">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <div class="input-with-icon">
+                                <i class="fas fa-user"></i>
+                                <input type="text" id="lastname" name="lastname" required placeholder="Фамилия">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="input-with-icon">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" id="email" name="email" required placeholder="Email">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="input-with-icon">
+                            <i class="fas fa-phone"></i>
+                            <input type="tel" id="phone" name="phone" placeholder="Телефон">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="input-with-icon">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="reg-password" name="password" required placeholder="Пароль">
+                            <button type="button" class="toggle-password">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                        <div class="password-strength">
+                            <div class="strength-bar"></div>
+                            <span class="strength-text"></span>
+                        </div>
+                        <ul class="password-hints">
+                            <li>Минимум 8 символов</li>
+                            <li>Заглавные и строчные буквы</li>
+                            <li>Цифры и специальные символы</li>
+                        </ul>
+                    </div>
+                    <div class="form-group">
+                        <div class="input-with-icon">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="reg-password-confirm" required placeholder="Подтвердите пароль">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="checkbox-group">
+                            <input type="checkbox" required>
+                            <span>Я согласен с <a href="/terms.html">условиями использования</a></span>
+                        </label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-auth">
+                        <i class="fas fa-user-plus"></i>
+                        Зарегистрироваться
+                    </button>
+                </form>
+                <div class="auth-social">
+                    <p>Или зарегистрируйтесь через</p>
+                    <div class="social-buttons">
+                        <a href="/auth/google" class="btn-social google">
+                            <i class="fab fa-google"></i>
+                        </a>
+                        <a href="/auth/vk" class="btn-social vk">
+                            <i class="fab fa-vk"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="auth-footer">
+                    Уже есть аккаунт? <a href="/login.html">Войти</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="/js/auth.js"></script>
+</body>
+</html>
