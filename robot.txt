@@ -1,0 +1,21 @@
+User-agent: *
+# Запрет технических страниц
+Disallow: /cart
+Disallow: /login
+Disallow: /logout
+Disallow: /register
+Disallow: /update_profile
+Disallow: /process_order
+Disallow: /order-success
+Disallow: /404.html
+
+Disallow: /*.jpg$
+Disallow: /*.jpeg$
+Disallow: /*.png$
+Disallow: /*.gif$
+Disallow: /*.webp$
+Disallow: /*.svg$
+
+Allow: /
+
+Sitemap: https://hash228-sobaka.github.io/sitemap.xml
