@@ -387,5 +387,31 @@ document.addEventListener('DOMContentLoaded', function() {
         updateCartCount();
     }
 
-    init();
+    function init() {
+        // Загрузка параметров из URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const typeParam = urlParams.get('type');
+        
+        // Обработчики событий для фильтров и сортировки
+        if (applyFiltersBtn) applyFiltersBtn.addEventListener('click', filterProducts);
+        if (resetFiltersBtn) resetFiltersBtn.addEventListener('click', resetFilters);
+        if (sortSelect) sortSelect.addEventListener('change', filterProducts);
+
+        // 1. Привязываем кнопки "В корзину" к товарам, которые УЖЕ есть в HTML
+        document.querySelectorAll('.add-to-cart').forEach(button => {
+            button.addEventListener('click', addToCart);
+        });
+
+        // 2. Запускаем фильтрацию при старте ТОЛЬКО если в ссылке передан тип гриля (например, ?type=gas)
+        if (typeParam) {
+            const typeCheckbox = document.querySelector(`input[name="grill-type"][value="${typeParam}"]`);
+            const allCheckbox = document.querySelector('input[name="grill-type"][value="all"]');
+            if (typeCheckbox) typeCheckbox.checked = true;
+            if (allCheckbox) allCheckbox.checked = false;
+            filterProducts();
+        }
+        
+        // Обновляем счетчик корзины в шапке
+        if (cartCount) updateCartCount();
+    }
 });
