@@ -18,4 +18,5 @@ Disallow: /*.svg$
 
 Allow: /
 
-Sitemap: https://hash228-sobaka.github.io/sitemap.xml
+Sitemap: http://grillmaster.ru/sitemap.xml
+Sitemap: http://grillmaster.ru/sitemapimages.xml
