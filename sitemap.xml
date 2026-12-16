@@ -7,10 +7,6 @@
         <lastmod>2026-12-12</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
-        <image:image>
-            <image:loc>https://github.io</image:loc>
-            <image:geo_location>Карелия</image:geo_location>
-        </image:image>
     </url>
 
     <url>
@@ -18,10 +14,6 @@
         <lastmod>2026-12-12</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.9</priority>
-        <image:image>
-            <image:loc>https://github.io</image:loc>
-            <image:geo_location>Карелия</image:geo_location>
-        </image:image>
     </url>
 
     <url>
@@ -29,10 +21,6 @@
         <lastmod>2026-12-12</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.8</priority>
-        <image:image>
-            <image:loc>https://github.io</image:loc>
-            <image:geo_location>Карелия</image:geo_location>
-        </image:image>
     </url>
 
     <url>
@@ -40,10 +28,6 @@
         <lastmod>2026-12-12</lastmod>
         <changefreq>daily</changefreq>
         <priority>0.5</priority>
-        <image:image>
-            <image:loc>https://github.io</image:loc>
-            <image:geo_location>Карелия</image:geo_location>
-        </image:image>
     </url>
 
 </urlset>
