@@ -63,7 +63,18 @@
     <main class="catalog-page">
         <div class="container">
             <h1 class="page-title">Каталог грилей</h1>
-            
+            <div class="catalog-search-wrapper">
+  <input 
+    type="text" 
+    id="catalogSearchInput" 
+    class="catalog-search-input" 
+    placeholder="Поиск грилей и аксессуаров (например: Weber, газовый, угольный)..."
+  >
+  <button type="button" id="catalogSearchClear" class="catalog-search-clear" title="Очистить">&times;</button>
+</div>
+<div id="catalogNoResults" class="catalog-no-results" style="display: none;">
+  По вашему запросу товаров не найдено. Попробуйте изменить запрос.
+</div>
             <!-- Фильтры и сортировка -->
             <div class="catalog-controls">
                 <button class="filter-toggle">Фильтры <i class="fas fa-sliders-h"></i></button>
@@ -389,6 +400,47 @@
     }
   ]
 }
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const searchInput = document.getElementById("catalogSearchInput");
+  const clearBtn = document.getElementById("catalogSearchClear");
+  const noResultsMsg = document.getElementById("catalogNoResults");
+  
+  // Укажите здесь класс ваших карточек товаров (например, '.product-card' или '.card')
+  const productCards = document.querySelectorAll(".product-card");
+
+  if (!searchInput) return;
+
+  function filterProducts() {
+    const query = searchInput.value.trim().toLowerCase();
+    clearBtn.style.display = query.length > 0 ? "block" : "none";
+    let visibleCount = 0;
+
+    productCards.forEach(function (card) {
+      const cardText = card.textContent.toLowerCase();
+      if (cardText.includes(query)) {
+        card.style.display = ""; // Показываем карточку
+        visibleCount++;
+      } else {
+        card.style.display = "none"; // Скрываем карточку
+      }
+    });
+
+    // Показываем сообщение, если ничего не найдено
+    if (noResultsMsg) {
+      noResultsMsg.style.display = visibleCount === 0 ? "block" : "none";
+    }
+  }
+
+  searchInput.addEventListener("input", filterProducts);
+
+  clearBtn.addEventListener("click", function () {
+    searchInput.value = "";
+    filterProducts();
+    searchInput.focus();
+  });
+});
 </script>
     <script src="https://jquery.com"></script>
 <script src="https://cloudflare.com"></script>
